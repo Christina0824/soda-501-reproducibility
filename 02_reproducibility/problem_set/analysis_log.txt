@@ -1,0 +1,19 @@
+Starting analysis pipeline
+Timestamp: 2026-01-23T03:26:39.129755
+Random seed set to 123
+Loading dataset from data/raw/education_income.csv
+Rows loaded: 95
+Columns loaded: 5
+Cleaning education/income data
+Rows after cleaning: 95
+Rows with finite log(income): 95
+Saving processed data to data/processed/cleaned_education_income.csv
+Fitting Model 1: income ~ education
+Fitting Model 2: income ~ education + education^2
+Fitting Model 3: log(income) ~ education (finite log income rows only)
+Saving regression summaries to outputs/tables/
+Saving regression coefficients table to outputs/tables/regression_coefficients.csv
+Creating and saving plot
+Saving session information to outputs/session_info.txt
+Running reproducibility check: refit Model 1 with same data/seed
+Analysis pipeline completed successfully
